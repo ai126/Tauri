@@ -1,0 +1,15 @@
+{
+  "$schema": "https://schema.tauri.app/config/2.0",
+  "productName": "Tarot Reader",
+  "version": "0.1.0",
+  "identifier": "com.tarot.reader",
+  "app": {
+    "windows": [
+      {
+        "title": "塔罗牌解读",
+        "width": 1024,
+        "height": 768
+      }
+    ]
+  }
+}

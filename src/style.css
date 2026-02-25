@@ -1,0 +1,175 @@
+/* 全局样式重置 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: '微软雅黑', 'Microsoft YaHei', sans-serif;
+  background-color: #F5F0E6;
+  color: #333;
+  line-height: 1.6;
+}
+
+#app {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* 按钮样式 */
+.btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background-color: #6A0DAD;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #8A2BE2;
+}
+
+.btn-secondary {
+  background-color: #E0E0E0;
+  color: #404040;
+}
+
+.btn-secondary:hover {
+  background-color: #BDBDBD;
+}
+
+/* 卡片样式 */
+.card {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  padding: 16px;
+  margin: 8px;
+}
+
+/* 布局样式 */
+.container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  padding: 16px;
+  background-color: #6A0DAD;
+  color: white;
+  text-align: center;
+}
+
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  overflow: auto;
+}
+
+.footer {
+  padding: 12px;
+  background-color: #f0f0f0;
+  text-align: center;
+  font-size: 12px;
+  color: #666;
+}
+
+/* 牌位容器样式 */
+.cards-container {
+  display: flex;
+  justify-content: space-around;
+  margin: 20px 0;
+}
+
+.card-position {
+  flex: 1;
+  max-width: 300px;
+  text-align: center;
+}
+
+.card-image {
+  width: 100%;
+  max-height: 300px;
+  object-fit: contain;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin: 8px 0;
+}
+
+.card-name {
+  font-weight: bold;
+  margin: 8px 0;
+}
+
+/* 解读区域样式 */
+.interpretation-area {
+  margin-top: 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.interpretation-section {
+  flex: 1;
+  margin-bottom: 16px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  padding: 16px;
+  overflow: auto;
+}
+
+.section-title {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 12px;
+  color: #6A0DAD;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 8px;
+}
+
+/* 操作区域样式 */
+.operation-area {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin: 16px 0;
+}
+
+/* 状态信息样式 */
+.status-info {
+  font-size: 12px;
+  color: #666;
+  text-align: center;
+  margin-top: 8px;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .cards-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .card-position {
+    max-width: 250px;
+    margin-bottom: 20px;
+  }
+  
+  .operation-area {
+    flex-wrap: wrap;
+  }
+}
