@@ -1,0 +1,39 @@
+name: Build Tauri Android App
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build-android:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Install Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Install Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Build Android APK
+        run: |
+          npm run tauri android init
+          npm run tauri android build
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v3
+        with:
+          name: tarot-reader.apk
+          path: src-tauri/target/aarch64-linux-android/release/bundle/apk/*.apk
