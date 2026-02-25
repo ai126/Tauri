@@ -41,7 +41,7 @@ jobs:
           npm run tauri android build
 
       - name: Upload APK
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v4
         with:
           name: tarot-reader.apk
           path: src-tauri/target/aarch64-linux-android/release/bundle/apk/*.apk
